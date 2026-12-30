@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 224" width="410" height="224" role="img" aria-labelledby="t">
+  <title id="t">Pulse: hardware monitor for Windows with an in-game overlay. C#, .NET 10, WPF</title>
+  <defs>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3eb489" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#3eb489" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="24" y="24" width="362" height="84" rx="4"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+    .a { animation: run 9s linear infinite; }
+    .b { animation: run 14s linear infinite; }
+    @keyframes run { to { transform: translateX(-362px); } }
+    @media (prefers-reduced-motion: reduce) { .a, .b { animation: none; } }
+  </style>
+  <rect x=".5" y=".5" width="409" height="219" rx="8" fill="#1a1a1a" stroke="#424348"/>
+  <rect x="24" y="24" width="362" height="84" rx="4" fill="#242424"/>
+  <path d="M24 52H386M24 80H386" stroke="#424348"/>
+  <g clip-path="url(#c)">
+    <g class="b">
+      <path id="w2" d="M24 78 60 74 96 82 132 70 168 76 204 66 240 78 276 72 312 84 348 74 386 78" fill="none" stroke="#4682b4" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M386 78 422 74 458 82 494 70 530 76 566 66 602 78 638 72 674 84 710 74 748 78" fill="none" stroke="#4682b4" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+    <g class="a">
+      <path d="M24 66 48 58 72 62 96 44 120 50 144 38 168 56 192 48 216 60 240 40 264 46 288 34 312 52 336 58 362 50 386 66 410 58 434 62 458 44 482 50 506 38 530 56 554 48 578 60 602 40 626 46 650 34 674 52 698 58 724 50 748 66V108H24Z" fill="url(#area)"/>
+      <path d="M24 66 48 58 72 62 96 44 120 50 144 38 168 56 192 48 216 60 240 40 264 46 288 34 312 52 336 58 362 50 386 66 410 58 434 62 458 44 482 50 506 38 530 56 554 48 578 60 602 40 626 46 650 34 674 52 698 58 724 50 748 66" fill="none" stroke="#01e5c7" stroke-width="2.200" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="24" y="142" font-size="20" font-weight="700" fill="#ffffff">Pulse</text>
+  <text x="24" y="166" font-size="15" fill="#b5bfc6">Hardware monitor for Windows, shown over the game</text>
+  <text x="24" y="194" font-size="14" fill="#3eb489">C#, .NET 10, WPF</text>
+</svg>
