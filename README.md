@@ -25,6 +25,7 @@ Form Poll Creator and Restaurant Finder are public: click the card to see the co
 
 | | |
 |---|---|
-| **Front end** | JavaScript, TypeScript, Vue, Nuxt, Quasar, Pinia, Angular, React, Tailwind CSS |
+| **Front end** | HTML, CSS, JavaScript, TypeScript, Vue, Nuxt, Quasar, Pinia, Angular, React, Tailwind CSS |
 | **Back end and data** | Node.js, Express, C#, .NET, REST APIs, SQL Server, MySQL, MongoDB, Firebase |
+| **Desktop apps** | C#, .NET 10, WPF, XAML, ASP.NET Core, ONNX Runtime, LiveKit, NAudio |
 | **Tools** | Git, Docker, CI/CD, AWS, Azure, Google Cloud, Jest, Vitest, Playwright |
