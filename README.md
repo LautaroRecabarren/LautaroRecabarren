@@ -6,6 +6,8 @@ I have been building web applications since 2019, working remotely for companies
 
 <img src="assets/line.svg" width="840" alt="">
 
+## My personal projects
+
 <img src="assets/sep-hand-control.svg" width="840" alt="Handy Controller: hand tracking with an ordinary webcam. It moves a 3D hand in real time, to use your hands instead of VR controllers. Working prototype. Built with C#, .NET 10, WPF and ONNX Runtime. Seguimiento de manos con una cámara web común.">
 
 **Can a camera replace VR controllers?** Handy Controller is my attempt to find out. A neural network finds the hand in the image, and a model of how a real hand works corrects what it sees: how far each joint bends, and how muscles and tendons make some fingers move together.
