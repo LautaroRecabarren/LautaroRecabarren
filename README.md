@@ -51,9 +51,9 @@ I have been building web applications since 2019, working remotely for companies
 
 <img src="assets/line.svg" width="840" alt="">
 
-<img src="assets/sep-voicechat.svg" width="840" alt="Koy VoiceApp: voice chat for Windows that runs on your own network. One PC hosts it and the others join with a short code. Built with C#, WPF, ASP.NET Core and LiveKit. Chat de voz para Windows que funciona en la propia red.">
+<img src="assets/sep-voicechat.svg" width="840" alt="KOII VoiceApp: voice chat for Windows that runs on your own network. One PC hosts it and the others join with a short code. Built with C#, WPF, ASP.NET Core and LiveKit. Chat de voz para Windows que funciona en la propia red.">
 
-<!-- KOY VOICEAPP: escribí la descripción debajo de esta línea -->
+<!-- KOII VOICEAPP: escribí la descripción debajo de esta línea -->
 
 The code of these projects is private. I can show it on a call.
 
