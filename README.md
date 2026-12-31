@@ -100,8 +100,8 @@ The code of these projects is private. I can show it on a call.
 
 <img src="assets/line.svg" width="840" alt="">
 
-<img src="assets/apolo.svg" width="840" alt="Apolo DAW, coming soon: a complete music studio, accessible to everyone. Un estudio de música completo, accesible para todos. Próximamente.">
+<img src="assets/apollo.svg" width="840" alt="Apollo DAW, coming soon: a complete music studio, accessible to everyone. Un estudio de música completo, accesible para todos. Próximamente.">
 
-I am also a music producer, composer, sound designer and musician. Apolo is the complete DAW I want to put within everyone's reach.
+I am also a music producer, composer, sound designer and musician. Apollo is the complete DAW I want to put within everyone's reach.
 
-También soy productor musical, compositor, diseñador sonoro y músico. Apolo es el DAW completo que quiero poner al alcance de todos.
+También soy productor musical, compositor, diseñador sonoro y músico. Apollo es el DAW completo que quiero poner al alcance de todos.
