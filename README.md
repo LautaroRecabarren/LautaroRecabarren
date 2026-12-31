@@ -103,7 +103,3 @@ The code of these projects is private. I can show it on a call.
 I am also a music producer, composer, sound designer and musician. Apolo is the complete DAW I want to put within everyone's reach.
 
 También soy productor musical, compositor, diseñador sonoro y músico. Apolo es el DAW completo que quiero poner al alcance de todos.
-
-<img src="assets/line.svg" width="840" alt="">
-
-<p align="center">Design made with love by <a href="https://imsophie.com/">imsophie.com</a></p>
