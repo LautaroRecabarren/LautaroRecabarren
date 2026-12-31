@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-labelledby="t">
-  <title id="t">Hand Control: Hand tracking with an ordinary webcam. It moves a 3D hand in real time, to use your hands instead of VR controllers. Working prototype. C#, .NET 10, WPF, ONNX Runtime</title>
+  <title id="t">Handy Controller: Hand tracking with an ordinary webcam. It moves a 3D hand in real time, to use your hands instead of VR controllers. Working prototype. C#, .NET 10, WPF, ONNX Runtime</title>
   
   <style>text { font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; } .scan { animation: scan 4s ease-in-out infinite; } @keyframes scan { 0%,100% { transform: translateY(0); } 50% { transform: translateY(172px); } } .rec { animation: rec 1.6s steps(2) infinite; } @keyframes rec { 50% { opacity: .25; } } @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
   <rect x=".5" y=".5" width="839" height="239" rx="8" fill="#1a1a1a" stroke="#424348"/>
   
   <defs><linearGradient id="ico" x1="48" y1="48" x2="208" y2="208" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#58a98a"/><stop offset=".45" stop-color="#549c90"/><stop offset="1" stop-color="#5f88ab"/></linearGradient></defs><svg x="40" y="20" width="48" height="48" viewBox="0 0 256 256"><rect x="2" y="2" width="252" height="252" rx="56" fill="#242424" stroke="#424348" stroke-width="4"/><g fill="none" stroke="url(#ico)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="M118 212 74 138 98 124 126 120 152 128ZM74 138 50 92M98 124 88 58M126 120 130 46M152 128 172 66M118 212 168 186 208 146"/></g><path d="M118 212h.1M74 138h.1M98 124h.1M126 120h.1M152 128h.1M50 92h.1M88 58h.1M130 46h.1M172 66h.1M168 186h.1M208 146h.1" fill="none" stroke="#55c7b3" stroke-width="24" stroke-linecap="round"/></svg>
-  <text x="103" y="55" font-size="32" font-weight="700" fill="#f0ead6" letter-spacing="-.500">Hand Control</text>
-  <text font-size="17" fill="#ddd8c8"><tspan x="40" y="94">Hand tracking with an ordinary webcam. It moves a 3D</tspan><tspan x="40" y="117">hand in real time, to use your hands instead of VR</tspan><tspan x="40" y="140">controllers. Working prototype.</tspan></text>
+  <text x="103" y="55" font-size="32" font-weight="700" fill="#e8e7e3" letter-spacing="-.500">Handy Controller</text>
+  <text font-size="17" fill="#d2d1cd"><tspan x="40" y="94">Hand tracking with an ordinary webcam. It moves a 3D</tspan><tspan x="40" y="117">hand in real time, to use your hands instead of VR</tspan><tspan x="40" y="140">controllers. Working prototype.</tspan></text>
   <text font-size="14" fill="#a3adb6"><tspan x="40" y="170">Seguimiento de manos con una cámara web común.</tspan><tspan x="40" y="189">Mueve una mano 3D en tiempo real. Prototipo.</tspan></text>
   <text x="40" y="222" font-size="15" fill="#58a98a">C#, .NET 10, WPF, ONNX Runtime</text>
   <rect x="556" y="24" width="248" height="192" rx="4" fill="#242424"/>
