@@ -49,6 +49,8 @@ I have been building web applications since 2019, working remotely for companies
 
 <img src="assets/guia-del-hogar.png" width="840" alt="House Keeper home screen with a made-up family: upcoming payments and a summary of finances, stock and chores">
 
+<img src="assets/house-keeper-finances.png" width="840" alt="House Keeper finances summary with a made-up family: what comes in, what goes out and what is left over in a normal month, with a chart of where the money goes">
+
 <img src="assets/line.svg" width="840" alt="">
 
 <img src="assets/sep-voicechat.svg" width="840" alt="KOII VoiceApp: voice chat for Windows that runs on your own network. One PC hosts it and the others join with a short code. Built with C#, WPF, ASP.NET Core and LiveKit. Chat de voz para Windows que funciona en la propia red.">
