@@ -4,11 +4,13 @@ I have been building web applications since 2019, working remotely for companies
 
 **Open to remote work.** [Message me on LinkedIn](https://www.linkedin.com/in/pace-lautaro/)
 
+<img src="assets/line.svg" width="840" alt="">
+
 <img src="assets/sep-hand-control.svg" width="840" alt="Hand Control: hand tracking with an ordinary webcam. It moves a 3D hand in real time, to use your hands instead of VR controllers. Working prototype. Built with C#, .NET 10, WPF and ONNX Runtime. Seguimiento de manos con una cámara web común.">
 
 <img src="assets/hand-control.webp" width="840" alt="Left: the 21 tracked points of a moving hand. Right: a 3D hand model copying the same movement">
 
-<br>
+<img src="assets/line.svg" width="840" alt="">
 
 <img src="assets/sep-pulse.svg" width="840" alt="Pulse: hardware monitor for Windows, with an in-game overlay, live graphs, disk health and a history for each game. It also explains the state of the PC in plain language. Built with C#, .NET 10, WPF, LibreHardwareMonitor and ETW. Monitor de hardware para Windows.">
 
@@ -27,19 +29,19 @@ I have been building web applications since 2019, working remotely for companies
   <img src="assets/pulse-overlay-editor.png" width="49%" alt="Pulse, Overlay tab: blocks that are dragged to arrange the in-game overlay">
 </p>
 
-<br>
+<img src="assets/line.svg" width="840" alt="">
 
 <img src="assets/sep-furniture-creator.svg" width="840" alt="Furniture Creator: 3D furniture designer. Change a measurement and the whole piece adapts, then export the cut list and drawings to PDF, CSV, DXF and STL. Built with React, TypeScript and Three.js. Diseño de muebles en 3D.">
 
 <img src="assets/furniture-creator.png" width="840" alt="Furniture Creator showing a two-door wardrobe in 3D with its measurements, material library and parameters">
 
-<br>
+<img src="assets/line.svg" width="840" alt="">
 
 <img src="assets/sep-guia-del-hogar.svg" width="840" alt="Guía del hogar: family finances, pantry and chores in one place. It works without internet, and everything stays encrypted on the PC. In English and Spanish. Built with C#, .NET 10 and WPF. Dinero, despensa y tareas de la casa en un solo lugar.">
 
 <img src="assets/guia-del-hogar.png" width="840" alt="Guía del hogar home screen with a made-up family: upcoming payments and a summary of finances, stock and chores">
 
-<br>
+<img src="assets/line.svg" width="840" alt="">
 
 <img src="assets/sep-voicechat.svg" width="840" alt="Voicechat: voice chat for Windows that runs on your own network. One PC hosts it and the others join with a short code. Built with C#, WPF, ASP.NET Core and LiveKit. Chat de voz para Windows que funciona en la propia red.">
 
