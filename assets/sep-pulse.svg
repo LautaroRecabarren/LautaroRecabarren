@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-labelledby="t">
+  <title id="t">Pulse: Hardware monitor for Windows that shows frame rate, temperatures and power over the game, and explains the state of the PC in plain language. C#, .NET 10, WPF</title>
+  
+  <style>text { font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; } .a { animation: run 8s linear infinite; } .b { animation: run 12s linear infinite; } @keyframes run { to { transform: translateX(-216px); } } .n { opacity: 0; animation: n 6s steps(1) infinite; } .n2 { animation-delay: 2s; } .n3 { animation-delay: 4s; } @keyframes n { 0% { opacity: 1; } 33.34% { opacity: 0; } } @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <rect x=".5" y=".5" width="839" height="239" rx="8" fill="#1a1a1a" stroke="#424348"/>
+  
+  <text x="39" y="51" font-size="32" font-weight="700" fill="#ffffff" letter-spacing="-.500">Pulse</text>
+  <text font-size="17" fill="#e4ebf1"><tspan x="40" y="86">Hardware monitor for Windows that shows frame rate,</tspan><tspan x="40" y="109">temperatures and power over the game, and explains</tspan><tspan x="40" y="132">the state of the PC in plain language.</tspan></text>
+  <text font-size="14" fill="#a3adb6"><tspan x="40" y="162">Monitor de hardware que se ve sobre el juego y explica</tspan><tspan x="40" y="181">el estado de la PC en palabras simples.</tspan></text>
+  <text x="40" y="214" font-size="15" fill="#3eb489">C#, .NET 10, WPF</text>
+  <defs><clipPath id="c1"><rect x="572" y="72" width="216" height="48"/></clipPath><clipPath id="c2"><rect x="572" y="168" width="216" height="36"/></clipPath></defs>
+  <rect x="556" y="24" width="248" height="104" rx="6" fill="#242424"/><rect x="556" y="136" width="248" height="80" rx="6" fill="#242424"/>
+  <text x="572" y="54" font-size="15" fill="#b5bfc6">FPS</text>
+  <g font-size="22" font-weight="700" fill="#ffffff" text-anchor="end"><text class="n" x="788" y="56">84</text><text class="n n2" x="788" y="56">79</text><text class="n n3" x="788" y="56">87</text></g>
+  <g clip-path="url(#c1)"><g class="a"><path d="M572.0 93.8L590.0 87.2L608.0 91.6L626.0 80.6L644.0 85.0L662.0 78.4L680.0 90.7L698.0 83.7L716.0 88.1L734.0 77.5L752.0 87.2L770.0 81.9L788.0 93.8L806.0 87.2L824.0 91.6L842.0 80.6L860.0 85.0L878.0 78.4L896.0 90.7L914.0 83.7L932.0 88.1L950.0 77.5L968.0 87.2L986.0 81.9L1004.0 93.8V120H572Z" fill="#3eb489" fill-opacity=".22"/><path d="M572.0 93.8L590.0 87.2L608.0 91.6L626.0 80.6L644.0 85.0L662.0 78.4L680.0 90.7L698.0 83.7L716.0 88.1L734.0 77.5L752.0 87.2L770.0 81.9L788.0 93.8L806.0 87.2L824.0 91.6L842.0 80.6L860.0 85.0L878.0 78.4L896.0 90.7L914.0 83.7L932.0 88.1L950.0 77.5L968.0 87.2L986.0 81.9L1004.0 93.8" fill="none" stroke="#01e5c7" stroke-width="2.200" stroke-linejoin="round"/></g></g>
+  <text x="572" y="160" font-size="14" fill="#b5bfc6">GPU</text><text x="788" y="160" font-size="15" font-weight="600" text-anchor="end" fill="#ff8c42">74 °C</text>
+  <g clip-path="url(#c2)"><g class="b"><path d="M572.0 192.8L590.0 189.4L608.0 193.5L626.0 186.0L644.0 188.7L662.0 182.6L680.0 190.1L698.0 184.3L716.0 187.7L734.0 191.1L752.0 186.0L770.0 190.8L788.0 192.8L806.0 189.4L824.0 193.5L842.0 186.0L860.0 188.7L878.0 182.6L896.0 190.1L914.0 184.3L932.0 187.7L950.0 191.1L968.0 186.0L986.0 190.8L1004.0 192.8" fill="none" stroke="#ff8c42" stroke-width="2" stroke-linejoin="round"/></g></g>
+</svg>

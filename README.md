@@ -4,41 +4,31 @@ I have been building web applications since 2019, working remotely for companies
 
 **Open to remote work.** [Message me on LinkedIn](https://www.linkedin.com/in/pace-lautaro/)
 
-## Hand Control
+<img src="assets/sep-hand-control.svg" width="840" alt="Hand Control: hand tracking with an ordinary webcam. It moves a 3D hand in real time, to use your hands instead of VR controllers. Working prototype. Built with C#, .NET 10, WPF and ONNX Runtime. Seguimiento de manos con una cámara web común.">
 
 <img src="assets/hand-control.webp" width="840" alt="Left: the 21 tracked points of a moving hand. Right: a 3D hand model copying the same movement">
 
-Hand tracking with an ordinary webcam. It finds 21 points on each hand and moves a 3D hand in real time, all on the PC. The goal is to use your hands instead of VR controllers. Working prototype.
+<br>
 
-Built with C#, WPF and ONNX Runtime.
-
-*Español: seguimiento de manos con una cámara web común. Encuentra 21 puntos en cada mano y mueve una mano 3D en tiempo real, sin salir de la PC.*
-
-## Pulse
+<img src="assets/sep-pulse.svg" width="840" alt="Pulse: hardware monitor for Windows that shows frame rate, temperatures and power over the game, and explains the state of the PC in plain language. Built with C#, .NET 10 and WPF. Monitor de hardware que se ve sobre el juego.">
 
 <img src="assets/pulse-overlay.webp" width="840" alt="Pulse overlay on top of the game Frostpunk, with frame rate, graphics card, processor and memory readings and live graphs">
 
-A hardware monitor for Windows, shown here over a game. It tracks frame rate, stutters, temperatures and power, checks disk health and explains the state of the PC in plain language. Available in English and Spanish.
+<br>
 
-Built with C#, .NET 10 and WPF.
-
-*Español: monitor de hardware para Windows que se ve sobre el juego. Mide FPS, tirones, temperaturas y consumo, y explica el estado de la PC en palabras simples.*
-
-## Furniture Creator
+<img src="assets/sep-furniture-creator.svg" width="840" alt="Furniture Creator: 3D furniture designer. Change a measurement and the whole piece adapts, then export the cut list and drawings to PDF, CSV, DXF and STL. Built with React, TypeScript and Three.js. Diseño de muebles en 3D.">
 
 <img src="assets/furniture-creator.png" width="840" alt="Furniture Creator showing a two-door wardrobe in 3D with its measurements, material library and parameters">
 
-A 3D furniture designer. Change a measurement and the whole piece adapts, then export the cut list and drawings to PDF, CSV, DXF and STL. It has 22 furniture models and 176 unit tests.
+<br>
 
-Built with React, TypeScript and Three.js.
+<img src="assets/sep-guia-del-hogar.svg" width="840" alt="Guía del hogar: family finances, pantry and chores in one place. It works without internet, and everything stays encrypted on the PC. In English and Spanish. Built with C#, .NET 10 and WPF. Dinero, despensa y tareas de la casa en un solo lugar.">
 
-*Español: diseño de muebles en 3D. Cambias una medida y se adapta todo el mueble; después exportas la lista de corte y los planos.*
+<img src="assets/guia-del-hogar.png" width="840" alt="Guía del hogar home screen with a made-up family: upcoming payments and a summary of finances, stock and chores">
 
-## Voicechat
+<br>
 
-<img src="assets/voicechat.svg" width="840" alt="Voicechat: voice chat for Windows that runs on your own network. One PC hosts it and the others join with a short code. C#, WPF, ASP.NET Core, LiveKit">
-
-*Español: chat de voz para Windows que funciona en la propia red. Una PC lo aloja y las demás entran con un código corto.*
+<img src="assets/sep-voicechat.svg" width="840" alt="Voicechat: voice chat for Windows that runs on your own network. One PC hosts it and the others join with a short code. Built with C#, WPF, ASP.NET Core and LiveKit. Chat de voz para Windows que funciona en la propia red.">
 
 The code of these projects is private. I can show it on a call.
 
