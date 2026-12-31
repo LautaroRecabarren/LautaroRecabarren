@@ -1,6 +1,6 @@
 <img src="assets/header.svg" width="840" alt="Lautaro Pace, full-stack developer. Vue, Nuxt, Angular, Node.js, .NET, C# and C++">
 
-I have been building web applications since 2019, working remotely for companies in the United States, Puerto Rico, Mexico, Israel and Argentina. Outside client work I build my own web and desktop tools.
+I have been building web applications since 2019, working remotely for companies in the United States, Puerto Rico, Mexico, Israel and Argentina. I also create my own software for the web and Windows: hand tracking with a webcam, a hardware monitor, a voice chat, and tools my family uses every day.
 
 **Open to remote work.** [Message me on LinkedIn](https://www.linkedin.com/in/pace-lautaro/)
 
