@@ -71,7 +71,9 @@ I have been building web applications since 2019, working remotely for companies
 
 <img src="assets/sep-voicechat.svg" width="840" alt="KOII VoiceApp: voice chat for Windows that runs on your own network. One PC hosts it and the others join with a short code. Built with C#, WPF, ASP.NET Core and LiveKit. Chat de voz para Windows que funciona en la propia red.">
 
-<!-- KOII VOICEAPP: escribí la descripción debajo de esta línea -->
+**"Discord is acting up again. Should we build our own?"** My wife and I play a lot of video games together. It started as a joke between us, and it became KOII.
+
+**"Discord anda mal otra vez. ¿Hacemos uno?"** Con mi esposa jugamos mucho a videojuegos. Empezó como un chiste entre nosotros y terminó siendo KOII.
 
 <img src="assets/koii-room.png" width="840" alt="KOII VoiceApp with sample people: voice channels on the left, showing who is muted, and a chat on the right">
 
