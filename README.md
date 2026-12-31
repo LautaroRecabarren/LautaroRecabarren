@@ -14,12 +14,18 @@ I have been building web applications since 2019, working remotely for companies
 
 <img src="assets/pulse-overlay.webp" width="840" alt="Pulse overlay on top of the game Frostpunk, with frame rate, graphics card, processor and memory readings and live graphs">
 
-<img src="assets/pulse-performance.png" width="418" alt="Pulse, Performance tab: live graphs for processor, memory, disks, graphics, network and battery">
-<img src="assets/pulse-status.png" width="418" alt="Pulse, Status tab: says in plain words what needs attention and why">
-<img src="assets/pulse-details.png" width="418" alt="Pulse, Detailed tab: every reading from processor, graphics, memory, disks and battery in one view">
-<img src="assets/pulse-disks.png" width="418" alt="Pulse, Disks tab: health, remaining life, temperature and hours of use for each drive">
-<img src="assets/pulse-games.png" width="418" alt="Pulse, Games tab: frame rate results, advice and before and after comparison for each game">
-<img src="assets/pulse-overlay-editor.png" width="418" alt="Pulse, Overlay tab: blocks that are dragged to arrange the in-game overlay">
+<p>
+  <img src="assets/pulse-performance.png" width="49%" alt="Pulse, Performance tab: live graphs for processor, memory, disks, graphics, network and battery">
+  <img src="assets/pulse-status.png" width="49%" alt="Pulse, Status tab: says in plain words what needs attention and why">
+</p>
+<p>
+  <img src="assets/pulse-details.png" width="49%" alt="Pulse, Detailed tab: every reading from processor, graphics, memory, disks and battery in one view">
+  <img src="assets/pulse-disks.png" width="49%" alt="Pulse, Disks tab: health, remaining life, temperature and hours of use for each drive">
+</p>
+<p>
+  <img src="assets/pulse-games.png" width="49%" alt="Pulse, Games tab: frame rate results, advice and before and after comparison for each game">
+  <img src="assets/pulse-overlay-editor.png" width="49%" alt="Pulse, Overlay tab: blocks that are dragged to arrange the in-game overlay">
+</p>
 
 <br>
 
