@@ -4,6 +4,26 @@ I have been building web applications since 2019, working remotely for companies
 
 **Open to remote work.** [Message me on LinkedIn](https://www.linkedin.com/in/pace-lautaro/)
 
+## Hand Control
+
+<img src="assets/hand-control.webp" width="840" alt="Left: the 21 tracked points of a moving hand. Right: a 3D hand model copying the same movement">
+
+Hand tracking with an ordinary webcam. It finds 21 points on each hand and moves a 3D hand in real time, all on the PC. The goal is to use your hands instead of VR controllers. Working prototype.
+
+Built with C#, WPF and ONNX Runtime.
+
+*Español: seguimiento de manos con una cámara web común. Encuentra 21 puntos en cada mano y mueve una mano 3D en tiempo real, sin salir de la PC.*
+
+## Pulse
+
+<img src="assets/pulse-overlay.webp" width="840" alt="Pulse overlay on top of the game Frostpunk, with frame rate, graphics card, processor and memory readings and live graphs">
+
+A hardware monitor for Windows, shown here over a game. It tracks frame rate, stutters, temperatures and power, checks disk health and explains the state of the PC in plain language. Available in English and Spanish.
+
+Built with C#, .NET 10 and WPF.
+
+*Español: monitor de hardware para Windows que se ve sobre el juego. Mide FPS, tirones, temperaturas y consumo, y explica el estado de la PC en palabras simples.*
+
 ## Furniture Creator
 
 <img src="assets/furniture-creator.png" width="840" alt="Furniture Creator showing a two-door wardrobe in 3D with its measurements, material library and parameters">
@@ -12,14 +32,15 @@ A 3D furniture designer. Change a measurement and the whole piece adapts, then e
 
 Built with React, TypeScript and Three.js.
 
-## More projects
+*Español: diseño de muebles en 3D. Cambias una medida y se adapta todo el mueble; después exportas la lista de corte y los planos.*
 
-<a href="https://github.com/LautaroRecabarren/Form-poll-creator"><img src="assets/form-poll-creator.svg" width="418" alt="Form Poll Creator: create forms and polls, read the answers in a table. Vue 3, TypeScript, Pinia"></a>
-<a href="https://github.com/LautaroRecabarren/Restaurant-Finder-UI"><img src="assets/restaurant-finder.svg" width="418" alt="Restaurant Finder: search with filters and a map view, designed for phones first. Vue 3, TypeScript, Tailwind CSS"></a>
-<img src="assets/pulse.svg" width="418" alt="Pulse: hardware monitor for Windows, shown over the game. C#, .NET 10, WPF">
-<img src="assets/hand-control.svg" width="418" alt="Hand Control: tracks 21 points per hand with a camera, all on the PC. Prototype. C#, WPF, ONNX Runtime">
+## Voicechat
 
-Form Poll Creator and Restaurant Finder are public: click the card to see the code. The others are private, and I can show them on a call.
+<img src="assets/voicechat.svg" width="840" alt="Voicechat: voice chat for Windows that runs on your own network. One PC hosts it and the others join with a short code. C#, WPF, ASP.NET Core, LiveKit">
+
+*Español: chat de voz para Windows que funciona en la propia red. Una PC lo aloja y las demás entran con un código corto.*
+
+The code of these projects is private. I can show it on a call.
 
 ## What I work with
 
