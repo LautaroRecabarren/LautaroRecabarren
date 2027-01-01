@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="840" alt="Lautaro Pace, full-stack developer. Vue, Nuxt, Angular, Node.js, .NET, C# and C++">
+<img src="assets/header.svg" width="840" alt="Lautaro Pace, full-stack developer. Web apps with Vue, Nuxt and Angular, hand tracking with a webcam, hardware monitors for Windows, and tools my family uses every day">
 
 I have been building web applications since 2019, working remotely for companies in the United States, Puerto Rico, Mexico, Israel and Argentina. I also create my own software for the web and Windows: hand tracking with a webcam, a hardware monitor, a voice chat, and tools my family uses every day.
 
@@ -8,11 +8,11 @@ I have been building web applications since 2019, working remotely for companies
 
 ## My personal projects
 
-<img src="assets/sep-hand-control.svg" width="840" alt="Handy Controller: hand tracking with an ordinary webcam. It moves a 3D hand in real time, to use your hands instead of VR controllers. Working prototype. Built with C#, .NET 10, WPF and ONNX Runtime. Seguimiento de manos con una cámara web común.">
+<img src="assets/sep-hand-control.svg" width="840" alt="Handy Controller: your hands instead of VR controllers. C#, .NET 10, WPF, ONNX Runtime">
 
-**Can a camera replace VR controllers?** Handy Controller is my attempt to find out. A neural network finds the hand in the image, and a model of how a real hand works corrects what it sees: how far each joint bends, and how muscles and tendons make some fingers move together.
+**Can a camera replace VR controllers?** Handy Controller is my attempt to find out. A neural network finds the hand in the image, and a model of how a real hand works corrects what it sees: how far each joint bends, and how muscles and tendons make some fingers move together. It works with an ordinary webcam and moves a 3D hand in real time. It is a working prototype.
 
-**¿Puede una cámara reemplazar los controles de realidad virtual?** Handy Controller es mi intento de averiguarlo. Una red neuronal encuentra la mano en la imagen, y un modelo de cómo funciona una mano real corrige lo que ve: hasta dónde dobla cada articulación y qué dedos se mueven juntos por sus músculos y tendones.
+**¿Puede una cámara reemplazar los controles de realidad virtual?** Handy Controller es mi intento de averiguarlo. Una red neuronal encuentra la mano en la imagen, y un modelo de cómo funciona una mano real corrige lo que ve: hasta dónde dobla cada articulación y qué dedos se mueven juntos por sus músculos y tendones. Funciona con una cámara web común y mueve una mano 3D en tiempo real. Es un prototipo funcional.
 
 <img src="assets/hand-control.webp" width="840" alt="Left: the 21 tracked points of a moving hand. Right: a 3D hand model copying the same movement">
 
@@ -22,11 +22,11 @@ I have been building web applications since 2019, working remotely for companies
 
 <img src="assets/line.svg" width="840" alt="">
 
-<img src="assets/sep-pulse.svg" width="840" alt="Pulse: hardware monitor for Windows, with an in-game overlay, live graphs, disk health and a history for each game. It also explains the state of the PC in plain language. Built with C#, .NET 10, WPF, LibreHardwareMonitor and ETW. Monitor de hardware para Windows.">
+<img src="assets/sep-pulse.svg" width="840" alt="Pulse: everything about your PC, explained. C#, .NET 10, WPF, LibreHardwareMonitor, ETW">
 
-**One tool instead of a dozen.** Knowing how a PC is doing usually means opening CPU-Z, GPU-Z, a hardware monitor, Resource Monitor, DxDiag and the Windows disk check. Pulse takes inspiration from all of them and brings monitoring, error diagnosis, bottlenecks and performance together. It has every detail for experts, and a simple, explained view for everyone else.
+**One tool instead of a dozen.** Knowing how a PC is doing usually means opening CPU-Z, GPU-Z, a hardware monitor, Resource Monitor, DxDiag and the Windows disk check. Pulse takes inspiration from all of them and brings monitoring, error diagnosis, bottlenecks and performance together. It has every detail for experts, and a simple, explained view for everyone else. It also shows live graphs on top of the game, checks the health of the disks and keeps a history for each game.
 
-**Una herramienta en lugar de una docena.** Saber cómo está una PC suele obligar a abrir CPU-Z, GPU-Z, un monitor de hardware, el Monitor de recursos, DxDiag y la revisión de discos de Windows. Pulse se inspira en todos ellos y reúne monitoreo, diagnóstico de errores, cuellos de botella y rendimiento. Tiene todo el detalle para expertos y una vista simple y explicada para los demás.
+**Una herramienta en lugar de una docena.** Saber cómo está una PC suele obligar a abrir CPU-Z, GPU-Z, un monitor de hardware, el Monitor de recursos, DxDiag y la revisión de discos de Windows. Pulse se inspira en todos ellos y reúne monitoreo, diagnóstico de errores, cuellos de botella y rendimiento. Tiene todo el detalle para expertos y una vista simple y explicada para los demás. También muestra gráficos en vivo sobre el juego, revisa la salud de los discos y guarda un historial de cada juego.
 
 <img src="assets/pulse-overlay.webp" width="840" alt="Pulse overlay on top of the game Frostpunk, with frame rate, graphics card, processor and memory readings and live graphs">
 
@@ -49,21 +49,21 @@ I have been building web applications since 2019, working remotely for companies
 
 <img src="assets/line.svg" width="840" alt="">
 
-<img src="assets/sep-furniture-creator.svg" width="840" alt="Furniture Creator: 3D furniture designer. Change a measurement and the whole piece adapts, then export the cut list and drawings to PDF, CSV, DXF and STL. Built with React, TypeScript and Three.js. Diseño de muebles en 3D.">
+<img src="assets/sep-furniture-creator.svg" width="840" alt="Furniture Creator: furniture that fits your space, in 3D. React, TypeScript, Three.js">
 
-**Born from being a father.** Furniture Creator is a tool for everyday life at home: design a piece that fits the space, see it in 3D and get the measurements to build it.
+**Born from being a father.** Furniture Creator is a tool for everyday life at home: design a piece that fits the space, see it in 3D and get the measurements to build it. Change one measurement and the whole piece adapts. The cut list and the drawings can be exported to PDF, CSV, DXF and STL.
 
-**Nació de ser padre.** Furniture Creator es una herramienta para el día a día de mi casa: diseñar un mueble que entre en el espacio, verlo en 3D y tener las medidas para construirlo.
+**Nació de ser padre.** Furniture Creator es una herramienta para el día a día de mi casa: diseñar un mueble que entre en el espacio, verlo en 3D y tener las medidas para construirlo. Al cambiar una medida, se adapta todo el mueble. La lista de corte y los planos se exportan a PDF, CSV, DXF y STL.
 
 <img src="assets/furniture-creator.png" width="840" alt="Furniture Creator showing a two-door wardrobe in 3D with its measurements, material library and parameters">
 
 <img src="assets/line.svg" width="840" alt="">
 
-<img src="assets/sep-guia-del-hogar.svg" width="840" alt="House Keeper: family finances, pantry and chores in one place. It works without internet, and everything stays encrypted on the PC. In English and Spanish. Built with C#, .NET 10 and WPF. Dinero, despensa y tareas de la casa en un solo lugar.">
+<img src="assets/sep-guia-del-hogar.svg" width="840" alt="House Keeper: your home in order, without internet. C#, .NET 10, WPF">
 
-**Privacy is a right that is easier to protect than to recover.** House Keeper also comes from family life. The idea is a closed circle: the information never leaves one PC at home, and the rest of the family connects to it. Phones come next and, maybe one day, home appliances.
+**Privacy is a right that is easier to protect than to recover.** House Keeper also comes from family life. It brings finances, pantry and chores together, works without internet, and keeps everything encrypted on the PC. It is available in English and Spanish. The idea is a closed circle: the information never leaves one PC at home, and the rest of the family connects to it. Phones come next and, maybe one day, home appliances.
 
-**La privacidad es un derecho más fácil de proteger que de recuperar.** House Keeper también nace de la vida en familia. La idea es un círculo cerrado: la información nunca sale de una PC de la casa, y el resto de la familia se conecta a ella. Lo próximo son los celulares y, quizá algún día, los electrodomésticos.
+**La privacidad es un derecho más fácil de proteger que de recuperar.** House Keeper también nace de la vida en familia. Reúne el dinero, la despensa y las tareas, funciona sin internet y guarda todo cifrado en la PC. Está en español e inglés. La idea es un círculo cerrado: la información nunca sale de una PC de la casa, y el resto de la familia se conecta a ella. Lo próximo son los celulares y, quizá algún día, los electrodomésticos.
 
 <img src="assets/guia-del-hogar.png" width="840" alt="House Keeper home screen with a made-up family: upcoming payments and a summary of finances, stock and chores">
 
@@ -71,11 +71,11 @@ I have been building web applications since 2019, working remotely for companies
 
 <img src="assets/line.svg" width="840" alt="">
 
-<img src="assets/sep-voicechat.svg" width="840" alt="KOII VoiceApp: voice chat for Windows that runs on your own network. One PC hosts it and the others join with a short code. Built with C#, WPF, ASP.NET Core and LiveKit. Chat de voz para Windows que funciona en la propia red.">
+<img src="assets/sep-voicechat.svg" width="840" alt="KOII VoiceApp: voice chat on your own network. C#, WPF, ASP.NET Core, LiveKit">
 
-**"Discord is acting up again. Should we build our own?"** My wife and I play a lot of video games together. It started as a joke between us, and it became KOII.
+**"Discord is acting up again. Should we build our own?"** My wife and I play a lot of video games together. It started as a joke between us, and it became KOII. It is a voice chat for Windows that runs on your own network: one PC hosts it and the others join with a short code.
 
-**"Discord anda mal otra vez. ¿Hacemos uno?"** Con mi esposa jugamos mucho a videojuegos. Empezó como un chiste entre nosotros y terminó siendo KOII.
+**"Discord anda mal otra vez. ¿Hacemos uno?"** Con mi esposa jugamos mucho a videojuegos. Empezó como un chiste entre nosotros y terminó siendo KOII. Es un chat de voz para Windows que funciona en la propia red: una PC lo aloja y las demás entran con un código corto.
 
 <img src="assets/koii-room.png" width="840" alt="KOII VoiceApp with sample people: voice channels on the left, showing who is muted, and a chat on the right">
 

@@ -15,11 +15,10 @@
      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
   <rect x=".5" y=".5" width="839" height="239" rx="8" fill="#1a1a1a" stroke="#424348"/>
   <rect width="840" height="240" rx="8" fill="url(#grid)" mask="url(#floor)"/>
-  <svg x="40" y="16" width="48" height="48" viewBox="0 0 48 48"><defs><linearGradient id="ico" x1="9" y1="9" x2="39" y2="39" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#58a98a"/><stop offset=".45" stop-color="#549c90"/><stop offset="1" stop-color="#5f88ab"/></linearGradient></defs><rect x=".5" y=".5" width="47" height="47" rx="3.500" fill="#242424" stroke="#424348"/><g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 0) scale(1)"><path stroke="url(#ico)" stroke-width="2" d="M11 9H37V35H11ZM24 9V35M11 22H24M24 17H37M14 35V39M34 35V39"/></g></svg>
-  <text x="104" y="51" font-size="32" font-weight="500" fill="#e8e7e3" letter-spacing="-.500">Furniture Creator</text>
-  <text font-size="17" fill="#d2d1cd"><tspan x="40" y="90">3D furniture designer. Change a measurement and the</tspan><tspan x="40" y="113">whole piece adapts, then export the cut list and</tspan><tspan x="40" y="136">drawings to PDF, CSV, DXF and STL.</tspan></text>
-  <text font-size="14" fill="#a3adb6"><tspan x="40" y="166">Diseño de muebles en 3D. Cambias una medida, se adapta</tspan><tspan x="40" y="185">todo y exportas la lista de corte y los planos.</tspan></text>
-  <text x="40" y="218" font-size="15" fill="#58a98a">React, TypeScript, Three.js</text>
+  <svg x="40" y="56" width="48" height="48" viewBox="0 0 48 48"><defs><linearGradient id="ico" x1="9" y1="9" x2="39" y2="39" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#58a98a"/><stop offset=".45" stop-color="#549c90"/><stop offset="1" stop-color="#5f88ab"/></linearGradient></defs><rect x=".5" y=".5" width="47" height="47" rx="3.500" fill="#242424" stroke="#424348"/><g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 0) scale(1)"><path stroke="url(#ico)" stroke-width="2" d="M11 9H37V35H11ZM24 9V35M11 22H24M24 17H37M14 35V39M34 35V39"/></g></svg>
+  <text x="104" y="92" font-size="36" font-weight="500" fill="#e8e7e3" letter-spacing="-.500">Furniture Creator</text>
+  <text x="40" y="146" font-size="22" fill="#d2d1cd">Furniture that fits your space, in 3D</text>
+  <text x="40" y="180" font-size="15" fill="#58a98a">React, TypeScript, Three.js</text>
   <defs><linearGradient id="oak" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#c9a873"/>
       <stop offset="1" stop-color="#a8854f"/>
